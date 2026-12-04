@@ -16,76 +16,49 @@
 	<link rel="stylesheet" href="vendors/nice-select/css/nice-select.css">
 	<!-- main css -->
 	<link rel="stylesheet" href="css/style.css">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,500,35;9..144,600,35;9..144,650,35&display=swap">
+  <link rel="stylesheet" href="assets/portfolio.css">
+  <link rel="stylesheet" href="assets/subpages.css">
 </head>
 
-<body class="blog_version">
+<body id="top" class="legacy-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html"><img class="flower-icon" src="img/favicon.png" width="32" height="32" alt=""> Faria Huq</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html#research" aria-current="location">Research</a>
+        <a href="index.html#news">News</a>
+        <a href="index.html#beyond">Outside Work</a>
+        <a class="nav-cv" href="static/files/Faria_CV.pdf">CV <span class="visually-hidden">(PDF)</span></a>
+      </nav>
+    </div>
+  </header>
 
-	<!--================ Start Header Area =================-->
-	<header class="header_area">
-		<div class="main_menu">
-			<nav class="navbar navbar-expand-lg navbar-light">
-				<div class="container">
-					<!-- Brand and toggle get grouped for better mobile display -->
-					<a class="navbar-brand logo_h" href="index.html"><img src="img/logo.png" alt="Faria Huq home"></a>
-					<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-					 aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-					</button>
-					<!-- Collect the nav links, forms, and other content for toggling -->
-					<div class="collapse navbar-collapse offset" id="navbarSupportedContent">
-						<ul class="nav navbar-nav menu_nav justify-content-end">
-							<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-							<li class="nav-item active"><a class="nav-link" href="research.html">Research</a></li>
-							<li class="nav-item submenu dropdown">
-								<a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
-								 aria-expanded="false">Life Before PhD</a>
-								<ul class="dropdown-menu">
-									<li class="nav-item"><a class="nav-link" href="projects.html">Old Projects</a></li>
-									<li class="nav-item"><a class="nav-link" href="achievements.html">Hackathons</a></li>
-									<li class="nav-item"><a class="nav-link" href="blogs.html">Blog</a></li>
-								</ul>
-							</li>
-							<li class="nav-item"><a class="nav-link" href="handicrafts.html">Upcycling</a></li>
-						</ul>
-					</div>
-				</div>
-			</nav>
-		</div>
-	</header>
-	<!--================ End Header Area =================-->
+  <main id="main" class="subpage" tabindex="-1">
 
-    <!--================ Start Banner Area =================-->
-    <section class="home_banner_area">
-		<div class="banner_inner">
-			<div class="container">
-				<div class="row">
-					<div class="col-lg-7">
-						<div class="banner_content">
-							<h1>Research projects</h1><p><a href="research.html">Publication archive</a></p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-    <!--================ End Banner Area =================-->
+    <header class="shell subpage-intro">
+      <h1>Research projects</h1>
+      <p><a href="research.html">Publication archive</a></p>
+    </header>
 
 
 	<!--================Start Portfolio Area =================-->
 	<section class="portfolio_area research_list_page" id="portfolio">
         <div class="container">
 
-			<p><h4>Research Topics</h4> <i>(use the filters to browse the full list of projects and papers)</i></p>
+			<h2 class="project-filters-heading">Research topics</h2>
 			<div class="filters portfolio-filter">
 
 				<ul>
-					<li data-filter=".humanagent"># Human-Agent Collaboration</li>
-					<li data-filter=".personalized"># Personalized AI</li>
-					<li data-filter=".collective"># Collective Reasoning</li>
-					<li data-filter=".webagents"># Web Agents</li>
-					<li data-filter=".llmui"># LLM Interfaces</li>
+					<li data-filter=".humanagent"><button type="button" aria-pressed="false">Human-Agent Collaboration</button></li>
+					<li data-filter=".personalized"><button type="button" aria-pressed="false">Personalized AI</button></li>
+					<li data-filter=".collective"><button type="button" aria-pressed="false">Collective Reasoning</button></li>
+					<li data-filter=".webagents"><button type="button" aria-pressed="false">Web Agents</button></li>
+					<li data-filter=".llmui"><button type="button" aria-pressed="false">LLM Interfaces</button></li>
                 </ul>
 
             </div>
@@ -94,9 +67,9 @@
             <div class="filters portfolio-filter topic-top-border">
 
                 <ul>
-                    <li class="active" data-filter="*">All</li>
-                    <li data-filter=".publication">Publications</li>
-                    <li data-filter=".earlier">Earlier Work</li>
+                    <li class="active" data-filter="*"><button type="button" aria-pressed="true">All</button></li>
+                    <li data-filter=".publication"><button type="button" aria-pressed="false">Publications</button></li>
+                    <li data-filter=".earlier"><button type="button" aria-pressed="false">Earlier Work</button></li>
                 </ul>
 				<i>(use the <i class="fa fa-expand" style="font-size: 24px;"></i> icon to view details for a project)</i>
             </div>
@@ -764,34 +737,21 @@
     <!--================End Portfolio Area =================-->
 
     <!--================Footer Area =================-->
-	<footer class="footer_area">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-12">
-                    <div class="footer_top flex-column">
-                        <div class="footer_logo">
-                            <a href="#">
-                                <img src="img/logo.png" alt="Faria Huq home">
-                            </a>
-                            <h4>Contact</h4>
-                        </div>
-                        <div class="footer_social">
-                            <a href="https://twitter.com/FariaHuqOaishi"><i class="fa fa-twitter"></i></a>
-							<a href="https://www.linkedin.com/in/faria-huq-058b2a145/"><i class="fa fa-linkedin"></i></a>
-							<a href="https://github.com/oaishi"><i class="fa fa-github"></i></a>
-							<a href="https://www.instagram.com/diy_of_oaishi/"><i class="fa fa-instagram"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row footer_bottom justify-content-center">
-                <p class="col-lg-8 col-sm-12 footer-text">
-                    <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> Faria Huq | Based on a template by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-            </div>
-        </div>
-    </footer>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p><img class="flower-icon" src="img/favicon.png" width="32" height="32" alt=""> Faria Huq · Pittsburgh, PA</p>
+      <nav aria-label="Contact and social links">
+        <a href="mailto:fhuq@andrew.cmu.edu">Email</a>
+        <a href="https://www.linkedin.com/in/faria-huq-058b2a145/">LinkedIn</a>
+        <a href="https://twitter.com/FariaHuqOaishi">X</a>
+        <a href="https://www.instagram.com/diy_of_oaishi/">Instagram</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+    <p class="shell site-credit">Based on a template by <a href="https://colorlib.com">Colorlib</a>.</p>
+  </footer>
     <!--================End Footer Area =================-->
 
     <!-- Optional JavaScript -->
@@ -817,8 +777,8 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> Faria
 		    });
 
 		    $('.portfolio-filter li').on('click', function () {
-		        $('.portfolio-filter li').removeClass('active');
-		        $(this).addClass('active');
+		        $('.portfolio-filter li').removeClass('active').find('button').attr('aria-pressed', 'false');
+		        $(this).addClass('active').find('button').attr('aria-pressed', 'true');
 		        var filterValue = $(this).attr('data-filter');
 		        $grid.isotope({ filter: filterValue });
 		    });
